@@ -23,6 +23,18 @@ import {
 // Share the short email retry cooldown across auth screens within this app session.
 // It contains no credentials or email addresses; server rate limits remain authoritative.
 let emailSentAt = 0;
+
+// Cloudflare exports static HTML, so each supported auth URL needs a page.
+export function generateStaticParams() {
+  return [
+    "register",
+    "sign-in",
+    "forgot-password",
+    "reset-password",
+    "verify",
+  ].map((mode) => ({ mode }));
+}
+
 export default function Auth() {
   const { mode } = useLocalSearchParams<{ mode: string }>();
   return <AuthForm key={mode} mode={mode} />;
