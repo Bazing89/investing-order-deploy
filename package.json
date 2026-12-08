@@ -59,7 +59,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.cjs",
     "lisa:build": "node scripts/build-lisa-worker.cjs",
-    "lisa:typecheck": "tsc --project workers/lisa/tsconfig.json"
+    "lisa:typecheck": "tsc --project workers/lisa/tsconfig.json",
+    "build": "expo export --platform web"
   },
   "private": true
 }
