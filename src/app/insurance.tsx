@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { View } from "react-native";
-import { Link } from "expo-router";
+import { Link, router } from "expo-router";
 import { ProtectionNote } from "@/components/investing/protection-note";
 import { ExternalLink } from "@/components/external-link";
 import { AttainedAgeCalculator } from "@/components/investing/attained-age-calculator";
@@ -230,6 +230,17 @@ export default function InsuranceReview() {
               your goals. Modified Endowment Contract (MEC) testing under IRC
               §7702A is separate from GPT corridor limits.
             </Txt>
+            <Card>
+              <Badge>LISA · ILLUSTRATION REVIEW</Badge>
+              <Txt size={20}>Have a cash-value policy illustration?</Txt>
+              <Txt size={12} color={C.muted}>
+                Upload the PDF to check the accumulation-design checklist,
+                inspect the ledger and ask page-cited questions.
+              </Txt>
+              <Button onPress={() => router.push("/lisa")}>
+                Open LISA analysis
+              </Button>
+            </Card>
             <ProtectionNote concise />
             <Link href={{ pathname: "/learn", params: { topic: "vul" } }}>
               <Txt color={C.green}>
