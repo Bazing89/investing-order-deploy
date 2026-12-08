@@ -14,6 +14,7 @@ const nav = [
     href: "/insurance",
     icon: "shield",
   },
+  { label: "LISA analysis", mobile: "LISA", href: "/lisa", icon: "chart" },
   { label: "Learn", mobile: "Learn", href: "/learn", icon: "learn" },
   {
     label: "Settings",

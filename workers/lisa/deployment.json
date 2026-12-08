@@ -1,0 +1,23 @@
+{
+  "name": "investing-order-lisa-api",
+  "main_module": "worker.js",
+  "compatibility_date": "2026-12-07",
+  "bindings": [
+    { "name": "AI", "type": "ai" },
+    {
+      "name": "SESSIONS",
+      "type": "durable_object_namespace",
+      "class_name": "LisaSessionObject"
+    }
+  ],
+  "migrations": {
+    "new_tag": "lisa-v1",
+    "new_sqlite_classes": ["LisaSessionObject"]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": { "enabled": true, "invocation_logs": false },
+    "traces": { "enabled": true, "head_sampling_rate": 0.1 }
+  }
+}
